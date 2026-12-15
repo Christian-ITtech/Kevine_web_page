@@ -1,0 +1,206 @@
+/*=====1. Rémise à zéro ===== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/*=====2. Base de la page ===== */
+body {
+    margin: 0;
+    padding: 0;
+background-color: aliceblue;
+color: #24352e ;
+font-family: Arial, sans-serif;
+font-size: 1rem;
+line-height: 1.5;
+}
+
+/*=====3. En-tete et menu ===== */
+header {
+    background-color: #064e3b;
+    color: white;
+    padding: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between
+    gap: 1.5rem;
+}
+
+/* Photo de profil */
+header img {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    object-fit: cover ;
+    border: 0,3rem solid #e8bd55;
+}
+
+/* Nom complet*/
+header h1 {
+    color: white;
+    font-size: 2rem;
+    flex: 1;
+}
+
+/* Mise en valeur du prénom*/
+header h1 span {
+    color: #e8bd55;
+}
+
+/* Présentation sous le nom */
+header p { 
+    width: 100%;
+    font-size: 1.1rem;
+    color: #f5f5ef;
+}
+
+/* Menu */
+nav { 
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.6rem 1rem;
+    border-radius: 2rem;
+    transition:0,3s ;
+}
+
+nav a:hover {
+    background-color: #e8bd55;
+    color: #064e3b;
+}
+
+/ *===== 4. Sections ===== */
+main {
+    max-width: 75rem;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+section {
+    background-color: white;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 0.3rem 1rem rgba(0, 0, 0, 0.08);
+    border-left: 0.3rem solid #e8bd55;
+}
+
+section h2 {
+    color: #064e3b;
+    font-size: 1,7 rem;
+    border-bottom: 0.15rem solid #e8bd55;
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+}
+
+section h3{
+    color: #087451;
+    font-size: 1.2rem ;
+}
+
+section p {
+    color: #42534b;
+    text-align: justify;
+}
+
+/*===== 5. compétences ===== */
+#compétences ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+#compétences li {
+    background-color: #e8f1e9;
+    padding: 0.9rem;
+    border-radius: 0.7rem;
+    flex: 1 1 14rem;
+    border: 0.08rem solid #c9ddcd;
+}
+
+#compétences strong {
+    color: #064e3b;
+}
+
+/*===== 6. parcours ===== */
+#parcours ul {
+    list-style: none;
+    padding: 0;
+}
+
+#parcours li {
+    background-color: #f5f5ef;
+    padding: 1rem;
+    margin-bottom: 0.8rem;
+    border-left: 0.25rem solid #e8bd55;
+    border-radius: 0.5rem;
+}
+
+#parcours b {
+    color: #087451;
+}
+
+/*===== 7. Formulaire et contact ===== */
+#contact strong {
+    color: #087451;
+}
+
+#contact a {
+    color: #087451;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    color: #b58925;
+    text-decoration: underline;
+}
+
+/*===== 8. Pied de la page ===== */
+footer {
+    background-color: #064e3b;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+/*===== Adaptation aux petits écrans ===== */
+@media (max-width: 40rem) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+    heaser h1 {
+        flex:auto ;
+        font-size: 1.6rem;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+    main {
+        padding: 0.1rem;
+    }
+    section {
+        padding: 1.2rem;
+    }
+}
